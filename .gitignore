@@ -1,0 +1,15 @@
+.env
+.env.*
+*.key
+*.pem
+*secret*
+credentials*.json
+config_live*.yaml
+*.parquet
+*.db
+*.sqlite*
+logs/
+*.log
+__pycache__/
+.ipynb_checkpoints/
+.venv/
