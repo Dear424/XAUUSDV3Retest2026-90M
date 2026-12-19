@@ -1,0 +1,16 @@
+# XAUUSD V3 Audit Report (Phase 0 – Phase 4)
+- **Date:** 2026-12-19
+- **Data:** Dukascopy M1 2023-01-02 to 2026-12-04 (~1.39M bars, clean: 0 dup/null/neg/zero/sat)
+- **Phase 0:** Engine standardized (`v3_engine/`), SHA256 verified identical across 2 runs.
+- **Phase 2 (M1 Realistic Execution):**
+  - `+$0.00/trade`: 857 trades | WR 30.69% | PF 1.092 | Net +46.12R | MaxDD 46.59R
+  - `+$0.25/trade`: 856 trades | WR 30.02% | PF 1.032 | Net +16.60R | MaxDD 64.59R
+  - `+$0.50/trade`: 856 trades | WR 29.44% | PF 0.975 | Net -13.72R | MaxDD 83.63R
+- **Phase 3 (Re-baseline):** Profit concentrated in 2025 (+75.54R) and BUY side (+107.77R vs SELL -61.65R).
+- **Phase 4 (Overfitting & Ablation):**
+  - 4.1 OOS 2025-2026 (+$0.25): PF 1.262 (+59.44R) [2025: +70.4R, 2026: -11.0R]
+  - 4.2 OOS 2023-2024 (+$0.25): PF 0.856 (-42.84R) [FAIL]
+  - 4.4 Ablation: Removing `ATR%` filter -> PF 1.155 (+95.4R); removing `Vol` filter -> PF 1.141 (+80.3R)
+  - 4.5 Weekday pairs: Friday carries almost all profitability.
+  - 4.6 Sensitivity: Smooth surface, higher `k` (4.5) improves PF to 1.155.
+- **Next:** Inspect Phase 4.3 (`phase4_3_walk_forward.csv`) & 4.8 (DSR), then proceed to Phase 5 (Exness live Shadow spread/tick audit).

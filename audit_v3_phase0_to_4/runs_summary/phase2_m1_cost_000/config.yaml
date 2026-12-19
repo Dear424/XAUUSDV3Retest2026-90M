@@ -1,0 +1,36 @@
+version: v3_phase2_realistic_m1
+data_years:
+- 2023
+- 2024
+- 2025
+- 2026
+data_dir: /content/drive/MyDrive/XAUUSD_Data
+timeframe: 15min
+breakout_n: 20
+ema_span: 200
+atr_period: 14
+vol_ma_period: 20
+vol_ratio_min: 1.1
+spread_max_usd: 1.5
+blacklist_utc:
+- 22
+- 1
+- 9
+- 10
+- 16
+use_ny_blacklist: false
+skip_weekdays:
+- 2
+- 3
+- 6
+atr_pct_mode: expanding_q
+atr_pct_fixed: 0.091
+atr_pct_quantile: 0.25
+atr_pct_min_bars: 1000
+sl_atr_mult: 2.0
+chandelier_k: 4.0
+cb_max_consec_losses: 3
+cb_cooldown_bars: 16
+cb_reset_after_cooldown: true
+extra_cost_usd: 0.0
+swap_usd_per_night: 0.0

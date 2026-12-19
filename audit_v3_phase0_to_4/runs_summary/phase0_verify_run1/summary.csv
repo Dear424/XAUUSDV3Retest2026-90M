@@ -1,0 +1,2 @@
+run_id,version,trades,win_rate_pct,profit_factor,net_R,max_dd_R,trades_sha256
+phase0_verify_run1,v3_phase0_baseline,819,34.31,1.324,145.8515,26.1592,173e5f9776e40e3aa8012e4ee01a96369cbecff5db1a103b9d9bce92d7920094

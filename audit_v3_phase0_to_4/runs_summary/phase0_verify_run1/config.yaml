@@ -1,0 +1,31 @@
+version: v3_phase0_baseline
+data_years:
+- 2023
+- 2024
+- 2025
+- 2026
+data_dir: /content/drive/MyDrive/XAUUSD_Data
+timeframe: 15min
+breakout_n: 20
+ema_span: 200
+atr_period: 14
+vol_ma_period: 20
+vol_ratio_min: 1.1
+spread_max_usd: 1.5
+blacklist_utc:
+- 22
+- 1
+- 9
+- 10
+- 16
+skip_weekdays:
+- 2
+- 3
+- 6
+atr_pct_min: 0.091
+sl_atr_mult: 2.0
+chandelier_k: 4.0
+cb_max_consec_losses: 3
+cb_cooldown_bars: 16
+extra_cost_usd: 0.0
+initial_balance_r: 100.0
