@@ -1,0 +1,36 @@
+{
+  "project": "XAUUSD-V3 Staging Backtest Reference",
+  "data_source": "Dukascopy Tick Data 2026 (Touhid-HZ/xauusd-tick-data-2026)",
+  "total_ticks": 90401913,
+  "m1_bars": 329794,
+  "timeframe_tested": "M15",
+  "spread_avg_usd": 0.692,
+  "spread_max_usd": 15.0,
+  "max_spread_filter_usd": 1.5,
+  "trend_filter": "EMA 200",
+  "breakout_lookback_bars": 20,
+  "risk_reward_ratio": 2.0,
+  "circuit_breaker": "Cooldown 16 M15 bars (4 hours) after 3 consecutive losses",
+  "blacklist_utc_hours": [
+    22,
+    1,
+    9,
+    10,
+    16
+  ],
+  "blacklist_thai_hours": [
+    "05:00",
+    "08:00",
+    "16:00",
+    "17:00",
+    "23:00"
+  ],
+  "audit_metrics_0_extra_cost": {
+    "trades": 501,
+    "win_rate_pct": 38.12,
+    "profit_factor": 1.23,
+    "net_profit_usd": 72.0,
+    "max_drawdown_pct": 10.37,
+    "max_consecutive_losses": 8
+  }
+}
