@@ -1,6 +1,9 @@
-# XAUUSD-V3 Research & Backtest (2026)
+# วิจัยและทดสอบย้อนหลังระบบ XAUUSD-V3 (ปี 2026)
 
-- **Data Source:** Dukascopy Tick Data 2026 via `Touhid-HZ/xauusd-tick-data-2026` (90,401,913 ticks -> 329,794 M1 bars)
-- **Raw Data:** Stored separately in Google Drive (`parquet_2026/` & `XAUUSD_2026_M1_real_spread.parquet`)
-- **Strategy Tested:** M15 Breakout (N=20, RR 1:2) + EMA 200 Trend Filter + Max Spread <= $1.50 + Cooldown 4h after 3 consecutive losses + Blacklist UTC `{22, 1, 9, 10, 16}`
-- **Audited Result (0 Extra Cost):** 501 Trades | WR 38.12% | PF 1.23 | Net +$72.00 | MaxDD 10.37% | MaxCL 8
+- **แหล่งข้อมูล:** Dukascopy Tick Data ปี 2026 จาก `Touhid-HZ/xauusd-tick-data-2026` (90,401,913 Ticks → แปลงเป็น 329,794 แท่ง M1)
+- **ข้อมูลดิบ:** แยกเก็บไว้ใน Google Drive (`parquet_2026/` และ `XAUUSD_2026_M1_real_spread.parquet`) ไม่ได้อัปขึ้น GitHub เพราะไฟล์มีขนาดใหญ่
+- **กลยุทธ์ที่ทดสอบ:** M15 Breakout (N=20, RR 1:2) + ตัวกรองเทรนด์ EMA 200 + กรองสเปรดไม่เกิน $1.50 + Circuit Breaker (พัก 4 ชม. / 16 แท่ง หลังแพ้ติดกัน 3 ไม้) + งดเทรดชั่วโมงหลุมดำ (UTC `{22, 1, 9, 10, 16}` / เวลาไทย `05:00`, `08:00`, `16:00–17:00`, `23:00` น.)
+- **ผลลัพธ์ (Audit 0 Extra Cost):** 501 ไม้ | Win Rate `38.12%` | Profit Factor `1.23` | กำไรสุทธิ `+$72.00` | Max Drawdown `10.37%` | แพ้ติดกันสูงสุด `8` ไม้
+- **ผล Stress Test (บวก Slippage/ค่าคอมฯ เพิ่ม):**
+  - `+$0.25/ไม้`: กำไร `+$62.12` | PF `1.20` | MaxDD `11.11%`
+  - `+$0.50/ไม้`: กำไร `+$52.24` | PF `1.16` | MaxDD `11.91%`
