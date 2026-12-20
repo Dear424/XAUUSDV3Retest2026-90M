@@ -1,0 +1,31 @@
+{
+  "system_name": "Utsaha Fund v2.0",
+  "version": "2.0.1-BUY-ONLY-20-80",
+  "frozen_date": "2026-12-20",
+  "symbol": "XAUUSD",
+  "signal_source": "YAHOO_GC=F_H1 (temporary for Phase 5; compare against Exness MT5)",
+  "direction": "BUY_ONLY",
+  "schedule": "MON-FRI (skip entry bars that open on Sunday UTC)",
+  "assumed_spread_usd": 0.28,
+  "spread_max_usd": 0.60,
+  "extra_cost_usd_per_trade": 0.25,
+  "weights": {"V1": 0.20, "2B": 0.80},
+  "risk": {
+    "risk_per_trade_pct": 0.003,
+    "v1_effective_risk_pct": 0.0006,
+    "v2b_effective_risk_pct": 0.0024,
+    "daily_loss_cap_pct": 0.01,
+    "max_dd_breaker_pct": 0.088,
+    "max_open_trades": 2,
+    "max_trades_per_pillar": 1,
+    "breaker_equity_basis": "closed_trades"
+  },
+  "shadow": {"start_equity_usd": 1000.0, "h1_history_range": "120d"},
+  "block_bootstrap_12mo_p95_dd_pct": 7.7,
+  "block_bootstrap_12mo_p99_dd_pct": 9.9,
+  "kill_switch_v1_min_expectancy_R": 0.10,
+  "pillars": {
+    "V1": {"name": "V1_H1_Breakout", "tf_min": 60, "mode": "BREAKOUT", "breakout_n": 20, "ema_trend": 50, "atr": 14, "sl_atr": 1.5, "chandelier_k": 4.5},
+    "2B": {"name": "2B_H4_EMA_Pullback", "tf_min": 240, "mode": "PULLBACK", "ema_fast": 20, "ema_slow": 50, "atr": 14, "sl_atr": 1.5, "chandelier_k": 4.0}
+  }
+}

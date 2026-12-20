@@ -1,0 +1,30 @@
+{
+  "system_name": "Utsaha Fund v2.0",
+  "version": "2.0-BUY-ONLY",
+  "frozen_date": "2026-12-20",
+  "symbol": "XAUUSD",
+  "direction": "BUY_ONLY",
+  "schedule": "MON-FRI",
+  "spread_max_usd": 0.6,
+  "extra_cost_usd_per_trade": 0.25,
+  "data_range": "2020-2025 (2,080,540 M1 bars, HistData EST->UTC)",
+  "monthly_corr_v1_2b": 0.494,
+  "pillars": {
+    "V1_H1_Breakout": {
+      "tf": "60min",
+      "breakout_n": 20,
+      "ema_trend": 50,
+      "atr": 14,
+      "sl_atr": 1.5,
+      "chandelier_k": 4.5
+    },
+    "2B_H4_EMA_Pullback": {
+      "tf": "240min",
+      "ema_fast": 20,
+      "ema_slow": 50,
+      "atr": 14,
+      "sl_atr": 1.5,
+      "chandelier_k": 4.0
+    }
+  }
+}
